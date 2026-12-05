@@ -109,4 +109,24 @@ export const dialogues: Dialogue[] = [
       { spanish: 'encima de / dentro de / debajo de', russian: 'на / внутри / под', note: 'Предлоги места. Перед существительным сохраняем de: debajo del sofá = debajo de + el sofá.' },
     ],
   },
+  {
+    title: 'На кассе в магазине', subtitle: 'Оплачиваем покупки и просим чек', setting: 'Покупатель расплачивается за продукты в супермаркете.',
+    turns: [
+      { speaker: 'Cajera', spanish: 'Hola. ¿Encontraste todo lo que buscabas?', russian: 'Здравствуйте. Вы нашли всё, что искали?' },
+      { speaker: 'Cliente', spanish: 'Sí, gracias. ¿Cuánto es en total?', russian: 'Да, спасибо. Сколько всего?' },
+      { speaker: 'Cajera', spanish: 'Son doce mil quinientos pesos.', russian: 'С вас двенадцать тысяч пятьсот песо.' },
+      { speaker: 'Cliente', spanish: '¿Puedo pagar con tarjeta?', russian: 'Можно оплатить картой?' },
+      { speaker: 'Cajera', spanish: 'Sí, claro. ¿Querés una bolsa?', russian: 'Да, конечно. Вам нужен пакет?' },
+      { speaker: 'Cliente', spanish: 'No, gracias. Tengo una bolsa. ¿Me das el recibo, por favor?', russian: 'Нет, спасибо. У меня есть пакет. Дадите мне чек, пожалуйста?' },
+      { speaker: 'Cajera', spanish: 'Sí, aquí tenés. ¡Muchas gracias!', russian: 'Да, вот, пожалуйста. Большое спасибо!' },
+      { speaker: 'Cliente', spanish: 'Gracias. ¡Hasta luego!', russian: 'Спасибо. До свидания!' },
+    ],
+    phrases: [
+      { spanish: '¿Cuánto es en total?', russian: 'Сколько всего?', note: 'Вопрос о полной сумме покупки. Также можно спросить ¿Cuánto tengo que pagar? — «Сколько мне нужно заплатить?»' },
+      { spanish: '¿Puedo pagar con tarjeta?', russian: 'Можно оплатить картой?', note: 'Puedo — «могу / можно мне»; con tarjeta — «картой».' },
+      { spanish: '¿Querés una bolsa?', russian: 'Тебе нужен пакет?', note: 'Аргентинская форма с vos: querés. Во многих странах скажут ¿Quieres una bolsa?' },
+      { spanish: '¿Me das el recibo?', russian: 'Дашь мне чек?', note: 'Вежливая просьба в знакомом обращении vos. Recibo — чек / квитанция.' },
+      { spanish: 'Son doce mil quinientos pesos.', russian: 'С вас 12 500 песо.', note: 'Цены часто называют с глаголом ser: son… pesos. 12 500 — doce mil quinientos.' },
+    ],
+  },
 ]

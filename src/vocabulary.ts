@@ -1,4 +1,4 @@
-export type WordCategory = 'Местоимения' | 'Глаголы' | 'Приветствия' | 'Прилагательные' | 'Слова уроков'
+export type WordCategory = 'Числа' | 'Местоимения' | 'Глаголы' | 'Приветствия' | 'Прилагательные' | 'Слова уроков'
 export type Word = { es: string; ru: string; category: WordCategory; note?: string }
 
 export const pronounGuide = [
@@ -14,6 +14,16 @@ export const pronounGuide = [
 ]
 
 export const vocabulary: Word[] = [
+  ...[
+    ['1 · uno', 'один'], ['2 · dos', 'два'], ['3 · tres', 'три'], ['4 · cuatro', 'четыре'], ['5 · cinco', 'пять'], ['6 · seis', 'шесть'],
+    ['7 · siete', 'семь'], ['8 · ocho', 'восемь'], ['9 · nueve', 'девять'], ['10 · diez', 'десять'],
+    ['10 000 · diez mil', 'десять тысяч'], ['20 000 · veinte mil', 'двадцать тысяч'], ['30 000 · treinta mil', 'тридцать тысяч'], ['40 000 · cuarenta mil', 'сорок тысяч'],
+    ['50 000 · cincuenta mil', 'пятьдесят тысяч'], ['60 000 · sesenta mil', 'шестьдесят тысяч'], ['70 000 · setenta mil', 'семьдесят тысяч'], ['80 000 · ochenta mil', 'восемьдесят тысяч'],
+    ['90 000 · noventa mil', 'девяносто тысяч'], ['100 000 · cien mil', 'сто тысяч'], ['200 000 · doscientos mil', 'двести тысяч'], ['300 000 · trescientos mil', 'триста тысяч'],
+    ['400 000 · cuatrocientos mil', 'четыреста тысяч'], ['500 000 · quinientos mil', 'пятьсот тысяч'], ['600 000 · seiscientos mil', 'шестьсот тысяч'],
+    ['700 000 · setecientos mil', 'семьсот тысяч'], ['800 000 · ochocientos mil', 'восемьсот тысяч'], ['900 000 · novecientos mil', 'девятьсот тысяч'],
+    ['1 000 000 · un millón', 'один миллион'],
+  ].map(([es, ru]) => ({ es, ru, category: 'Числа' as const })),
   ...[
     ['yo', 'я'], ['vos', 'ты (Аргентина)'], ['tú', 'ты'], ['él', 'он'], ['ella', 'она'], ['usted', 'Вы (вежливо)'],
     ['nosotros / nosotras', 'мы'], ['ustedes', 'вы (множественное число)'], ['ellos', 'они (мужчины или смешанная группа)'], ['ellas', 'они (женская группа)'],
@@ -110,13 +120,5 @@ export const vocabulary: Word[] = [
     ['delante de', 'перед'], ['detrás de', 'за; позади'], ['entre', 'между'], ['cerca de', 'близко от; рядом с'], ['lejos de', 'далеко от'],
     ['Hay una mesa en la cocina.', 'На кухне есть стол.'], ['La mesa está en la cocina.', 'Стол находится на кухне.'],
     ['El libro está sobre la mesa.', 'Книга лежит на столе.'], ['Las llaves están dentro del cajón.', 'Ключи находятся внутри ящика.'],
-    ['1 · uno', 'один'], ['2 · dos', 'два'], ['3 · tres', 'три'], ['4 · cuatro', 'четыре'], ['5 · cinco', 'пять'], ['6 · seis', 'шесть'],
-    ['7 · siete', 'семь'], ['8 · ocho', 'восемь'], ['9 · nueve', 'девять'], ['10 · diez', 'десять'],
-    ['10 000 · diez mil', 'десять тысяч'], ['20 000 · veinte mil', 'двадцать тысяч'], ['30 000 · treinta mil', 'тридцать тысяч'], ['40 000 · cuarenta mil', 'сорок тысяч'],
-    ['50 000 · cincuenta mil', 'пятьдесят тысяч'], ['60 000 · sesenta mil', 'шестьдесят тысяч'], ['70 000 · setenta mil', 'семьдесят тысяч'], ['80 000 · ochenta mil', 'восемьдесят тысяч'],
-    ['90 000 · noventa mil', 'девяносто тысяч'], ['100 000 · cien mil', 'сто тысяч'], ['200 000 · doscientos mil', 'двести тысяч'], ['300 000 · trescientos mil', 'триста тысяч'],
-    ['400 000 · cuatrocientos mil', 'четыреста тысяч'], ['500 000 · quinientos mil', 'пятьсот тысяч'], ['600 000 · seiscientos mil', 'шестьсот тысяч'],
-    ['700 000 · setecientos mil', 'семьсот тысяч'], ['800 000 · ochocientos mil', 'восемьсот тысяч'], ['900 000 · novecientos mil', 'девятьсот тысяч'],
-    ['1 000 000 · un millón', 'один миллион'],
   ].map(([es, ru]) => ({ es, ru, category: 'Слова уроков' as const })),
 ]
