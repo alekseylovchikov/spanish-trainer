@@ -201,6 +201,34 @@ export const lessons: Lesson[] = [
       { prompt: 'La mesa ___ en la cocina. (Стол находится на кухне.)', answer: 'está', choices: ['hay', 'está', 'están'], hint: 'Стол уже известен; указываем, где он находится.' },
     ],
   },
+  {
+    id: 'numeros', title: 'Числа', subtitle: 'Считаем от 1 до 10 и до миллиона', icon: '123', color: 'lavender',
+    summary: 'Выучи числа от uno до diez и круглые числа от diez mil до un millón. Между ними составные числа обычно образуются сочетанием десятков, сотен и тысяч.',
+    notes: [
+      { title: 'От 1 до 10', text: '1 uno · 2 dos · 3 tres · 4 cuatro · 5 cinco · 6 seis · 7 siete · 8 ocho · 9 nueve · 10 diez.' },
+      { title: 'Десятки тысяч', text: '10 000 diez mil · 20 000 veinte mil · 30 000 treinta mil · 40 000 cuarenta mil · 50 000 cincuenta mil · 60 000 sesenta mil · 70 000 setenta mil · 80 000 ochenta mil · 90 000 noventa mil.' },
+      { title: 'Сотни тысяч', text: '100 000 cien mil · 200 000 doscientos mil · 300 000 trescientos mil · 400 000 cuatrocientos mil · 500 000 quinientos mil · 600 000 seiscientos mil · 700 000 setecientos mil · 800 000 ochocientos mil · 900 000 novecientos mil · 1 000 000 un millón.' },
+      { title: 'Как читать составные числа', text: 'Числа между круглыми значениями составляются из частей: 21 000 — veintiún mil; 35 000 — treinta y cinco mil; 125 000 — ciento veinticinco mil; 1 250 000 — un millón doscientos cincuenta mil.' },
+      { title: 'Обрати внимание', text: 'Перед существительным мужского рода uno обычно сокращается до un: un libro, veintiún libros. Но отдельно число — uno. Mil не получает -es: dos mil libros. Миллион — millón, а «два миллиона» — dos millones.' },
+    ],
+    flashcards: [
+      { front: { es: '1 · 2 · 3 · 4 · 5', ru: 'один · два · три · четыре · пять' }, back: { es: 'uno · dos · tres · cuatro · cinco', ru: '1 · 2 · 3 · 4 · 5' } },
+      { front: { es: '6 · 7 · 8 · 9 · 10', ru: 'шесть · семь · восемь · девять · десять' }, back: { es: 'seis · siete · ocho · nueve · diez', ru: '6 · 7 · 8 · 9 · 10' } },
+      { front: { es: '10 000 · 20 000 · 30 000', ru: 'десять · двадцать · тридцать тысяч' }, back: { es: 'diez mil · veinte mil · treinta mil', ru: '10 000 · 20 000 · 30 000' } },
+      { front: { es: '100 000', ru: 'сто тысяч' }, back: { es: 'cien mil', ru: '100 000' } },
+      { front: { es: '500 000', ru: 'пятьсот тысяч' }, back: { es: 'quinientos mil', ru: '500 000' } },
+      { front: { es: '1 000 000', ru: 'один миллион' }, back: { es: 'un millón', ru: '1 000 000' } },
+    ],
+    exercises: [
+      { prompt: 'Как будет 7?', answer: 'siete', choices: ['seis', 'siete', 'ocho'] },
+      { prompt: 'Как будет 10?', answer: 'diez', choices: ['doce', 'diez', 'dos'] },
+      { prompt: 'Как будет 20 000?', answer: 'veinte mil', choices: ['veinte mil', 'dos mil', 'cien mil'] },
+      { prompt: 'Как будет 50 000?', answer: 'cincuenta mil', choices: ['quinientos mil', 'cincuenta mil', 'cinco mil'] },
+      { prompt: 'Как будет 100 000?', answer: 'cien mil', choices: ['ciento mil', 'cien mil', 'un millón'] },
+      { prompt: 'Как будет 500 000?', answer: 'quinientos mil', choices: ['quinientos mil', 'cincuenta mil', 'cinco mil'] },
+      { prompt: 'Как будет 1 000 000?', answer: 'un millón', choices: ['un millón', 'cien mil', 'mil millones'] },
+    ],
+  },
 ]
 
 export const exerciseHelp: Record<string, ExerciseHelp> = {

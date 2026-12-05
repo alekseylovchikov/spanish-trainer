@@ -110,5 +110,13 @@ export const vocabulary: Word[] = [
     ['delante de', 'перед'], ['detrás de', 'за; позади'], ['entre', 'между'], ['cerca de', 'близко от; рядом с'], ['lejos de', 'далеко от'],
     ['Hay una mesa en la cocina.', 'На кухне есть стол.'], ['La mesa está en la cocina.', 'Стол находится на кухне.'],
     ['El libro está sobre la mesa.', 'Книга лежит на столе.'], ['Las llaves están dentro del cajón.', 'Ключи находятся внутри ящика.'],
+    ['uno', 'один'], ['dos', 'два'], ['tres', 'три'], ['cuatro', 'четыре'], ['cinco', 'пять'], ['seis', 'шесть'],
+    ['siete', 'семь'], ['ocho', 'восемь'], ['nueve', 'девять'], ['diez', 'десять'],
+    ['diez mil', 'десять тысяч'], ['veinte mil', 'двадцать тысяч'], ['treinta mil', 'тридцать тысяч'], ['cuarenta mil', 'сорок тысяч'],
+    ['cincuenta mil', 'пятьдесят тысяч'], ['sesenta mil', 'шестьдесят тысяч'], ['setenta mil', 'семьдесят тысяч'], ['ochenta mil', 'восемьдесят тысяч'],
+    ['noventa mil', 'девяносто тысяч'], ['cien mil', 'сто тысяч'], ['doscientos mil', 'двести тысяч'], ['trescientos mil', 'триста тысяч'],
+    ['cuatrocientos mil', 'четыреста тысяч'], ['quinientos mil', 'пятьсот тысяч'], ['seiscientos mil', 'шестьсот тысяч'],
+    ['setecientos mil', 'семьсот тысяч'], ['ochocientos mil', 'восемьсот тысяч'], ['novecientos mil', 'девятьсот тысяч'],
+    ['un millón', 'один миллион'],
   ].map(([es, ru]) => ({ es, ru, category: 'Слова уроков' as const })),
 ]
