@@ -33,10 +33,13 @@ export default function App() {
   const nextLesson = useMemo(() => lessons[(lessons.findIndex(item => item.id === lessonId) + 1) % lessons.length], [lessonId])
   const filteredVocabulary = useMemo(() => {
     const normalizedQuery = vocabQuery.trim().normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLocaleLowerCase('ru')
+    const digitsOnlyQuery = normalizedQuery.replace(/[\s.,_]/g, '')
+    const isNumberQuery = /^\d+$/.test(digitsOnlyQuery)
     return vocabulary.filter(word => {
       const categoryMatch = vocabFilter === 'Все слова' || word.category === vocabFilter
       const searchableText = `${word.es} ${word.ru} ${word.category}`.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLocaleLowerCase('ru')
-      return categoryMatch && (!normalizedQuery || searchableText.includes(normalizedQuery))
+      const numberMatch = isNumberQuery && searchableText.replace(/[\s.,_·]/g, '').includes(digitsOnlyQuery)
+      return categoryMatch && (!normalizedQuery || searchableText.includes(normalizedQuery) || numberMatch)
     })
   }, [vocabQuery, vocabFilter])
 
